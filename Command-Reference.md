@@ -17,7 +17,9 @@ repo-signal semantic [--limit n] [--use-chroma] "query"
 repo-signal semantic-upload [--dry-run] [--vector-store-id id]
 repo-signal export-codex [--local] <skill>
 repo-signal hygiene
-repo-signal wiki
+repo-signal wiki [path]
+repo-signal wiki plan [path]
+repo-signal wiki export [path] [--output path]
 repo-signal roadmap
 repo-signal --help
 repo-signal --version
@@ -36,8 +38,8 @@ repo-signal --version
 | `repoaware` | Build high-signal repo context for AI-assisted code questions | `repo-signal repoaware --mode debug "how does routing work"` |
 | `semantic` | Search smart symbol chunks for semantic repository recall | `repo-signal semantic "routing system"` |
 | `hygiene` | Check junk files, .gitignore, large files, and Git status | `repo-signal hygiene` |
-| `wiki` | Generate suggested GitHub Wiki structure and Home draft | `repo-signal wiki` |
+| `wiki` | Generate suggested GitHub Wiki structure, Home draft, or plan | `repo-signal wiki` |
 | `roadmap` | Generate a practical roadmap based on repo state | `repo-signal roadmap` |
 
 ---
-_Generated: 2026-05-11 11:13 — 11 commands_
+_Generated: 2026-05-12 00:02 — 11 commands_
