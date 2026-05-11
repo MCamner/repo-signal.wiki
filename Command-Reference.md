@@ -11,6 +11,7 @@ repo-signal scan
 repo-signal skill new <name> [--description text]
 repo-signal readme
 repo-signal readme-score [path]
+repo-signal publish-checklist [path]
 repo-signal repoaware [--mode mode] [--format format] "question"
 repo-signal semantic [--limit n] [--use-chroma] "query"
 repo-signal semantic-upload [--dry-run] [--vector-store-id id]
@@ -39,4 +40,4 @@ repo-signal --version
 | `roadmap` | Generate a practical roadmap based on repo state | `repo-signal roadmap` |
 
 ---
-_Generated: 2026-05-10 20:43 — 11 commands_
+_Generated: 2026-05-11 09:58 — 11 commands_
