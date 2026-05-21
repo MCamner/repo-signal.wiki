@@ -9,7 +9,7 @@ repo-signal analyze [path]
 repo-signal ask [--mode mode] "question"
 repo-signal demo [--generate] [path] [--output path] [--force]
 repo-signal doctor [path] [--format markdown|json] [--json]
-repo-signal inspect [path]
+repo-signal inspect [path] [--json|--format text|json]
 repo-signal scan
 repo-signal skill new <name> [--description text]
 repo-signal readme
@@ -36,7 +36,7 @@ repo-signal --version
 | `ask` | Ask an AI provider using ranked RepoAware context | `repo-signal ask --dry-run "how does routing work"` |
 | `demo` | Print or generate a short repo-signal demo flow | `repo-signal demo` |
 | `doctor` | Diagnose repo health, release maturity, docs quality, AI readiness, and skills | `repo-signal doctor` |
-| `inspect` | Show fast repo status, detected signals, issues, and next commit | `repo-signal inspect` |
+| `inspect` | Show fast repo status, detected signals, issues, next commit, or inspect.v1 JSON | `repo-signal inspect` |
 | `scan` | Scan repo structure and basic project signals | `repo-signal scan` |
 | `skill` | Create repo-local Codex skills | `repo-signal skill new repo-aware` |
 | `readme` | Analyze README clarity and missing sections | `repo-signal readme` |
@@ -47,4 +47,4 @@ repo-signal --version
 | `roadmap` | Generate a practical roadmap based on repo state | `repo-signal roadmap` |
 
 ---
-_Generated: 2026-05-21 03:30 — 13 commands_
+_Generated: 2026-05-21 22:53 — 13 commands_
