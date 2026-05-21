@@ -47,4 +47,4 @@ repo-signal --version
 | `roadmap` | Generate a practical roadmap based on repo state | `repo-signal roadmap` |
 
 ---
-_Generated: 2026-05-21 22:53 — 13 commands_
+_Generated: 2026-05-22 01:50 — 13 commands_
