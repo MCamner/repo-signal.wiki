@@ -10,6 +10,7 @@ repo-signal ask [--mode mode] "question"
 repo-signal demo [--generate] [path] [--output path] [--force]
 repo-signal doctor [path] [--format markdown|json] [--json]
 repo-signal inspect [path] [--json|--format text|json]
+repo-signal positioning [path] [--json|--format text|json]
 repo-signal scan
 repo-signal skill new <name> [--description text]
 repo-signal readme
@@ -23,6 +24,8 @@ repo-signal hygiene
 repo-signal wiki [path]
 repo-signal wiki plan [path]
 repo-signal wiki export [path] [--output path]
+repo-signal report [path] [--format text|markdown|json]
+repo-signal suggest [path] [--format text|markdown|json]
 repo-signal roadmap
 repo-signal --help
 repo-signal --version
@@ -43,8 +46,10 @@ repo-signal --version
 | `repoaware` | Build high-signal repo context for AI-assisted code questions | `repo-signal repoaware --mode debug "how does routing work"` |
 | `semantic` | Search smart symbol chunks for semantic repository recall | `repo-signal semantic "routing system"` |
 | `hygiene` | Check junk files, .gitignore, large files, and Git status | `repo-signal hygiene` |
+| `report` | Unified report — inspect + publish-checklist in text, markdown or JSON | — |
+| `suggest` | Safe patch suggestions — what to improve, no mutations | `repo-signal suggest .` |
 | `wiki` | Generate suggested GitHub Wiki structure, Home draft, or plan | `repo-signal wiki` |
 | `roadmap` | Generate a practical roadmap based on repo state | `repo-signal roadmap` |
 
 ---
-_Generated: 2026-05-22 14:20 — 13 commands_
+_Generated: 2026-05-26 20:06 — 15 commands_
