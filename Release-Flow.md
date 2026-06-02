@@ -1,34 +1,14 @@
 # Release Flow
 
-The `release.sh` script is a safe release-check wrapper. It does not publish automatically.
-
-## Steps
+## Recommended Release Check
 
 ```bash
-git status
-repo-signal doctor
-./release.sh
+git status --short
+python3 -m pytest -q
+repo-signal publish-checklist .
+repo-signal publish-checklist . --format json
 ```
 
-`release.sh` runs:
+## Release Notes
 
-1. git status check
-2. test suite
-3. doctor output
-4. README score
-
-## Before tagging a release, verify
-
-* working tree is clean
-* `VERSION` matches release target
-* `CHANGELOG.md` has entry for the version
-* tests pass
-* doctor output has no blockers
-* README score is acceptable
-
-## Tag and push
-
-```bash
-git tag vX.Y.Z
-git push origin vX.Y.Z
-```
+Keep release notes short, public-facing, and focused on user-visible change.
