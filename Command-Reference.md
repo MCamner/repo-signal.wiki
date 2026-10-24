@@ -9,7 +9,7 @@ repo-signal analyze [path]
 repo-signal ask [--mode mode] "question"
 repo-signal brief [path] [--format text|json] [--json]
 repo-signal demo [--generate] [path] [--output path] [--force]
-repo-signal doctor [path] [--format markdown|json] [--json]
+repo-signal doctor [path] [--format markdown|json] [--json] [--verification]
 repo-signal inspect [path] [--json|--format text|json]
 repo-signal readiness [path] [--format text|json] [--json]
 repo-signal review-export [path] [--vault PATH] [--force]
@@ -68,4 +68,4 @@ repo-signal --version
 | `roadmap` | Generate a practical roadmap based on repo state | `repo-signal roadmap` |
 
 ---
-_Generated: 2026-10-19 18:57 — 26 commands_
+_Generated for v1.9.0 — 26 commands_
